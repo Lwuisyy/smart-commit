@@ -53,7 +53,7 @@ sc
 
 That's it! Smart Commit analyzes your staged changes and generates a perfect commit message.
 
-![Demo](https://raw.githubusercontent.com/yourusername/smart-commit/main/demo.gif)
+![Demo](https://raw.githubusercontent.com/Lwuisyy/smart-commit/main/demo.gif)
 
 ## 📖 Usage
 
@@ -217,7 +217,7 @@ Contributions are welcome! Here's how to get started:
 
 ## 📄 License
 
-MIT © [Your Name](https://github.com/yourusername)
+MIT © [Lwuisyy](https://github.com/Lwuisyy)
 
 ---
 
